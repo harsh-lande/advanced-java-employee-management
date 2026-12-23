@@ -31,6 +31,9 @@ The project demonstrates how Java, JSP, Servlets, and JDBC work together to perf
 
 ## Project Structure
 
+## Project Structure
+
+```text
 advanced-java-employee-management/
 │
 ├── src/
@@ -54,7 +57,7 @@ advanced-java-employee-management/
 ├── .project
 ├── .gitignore
 └── README.md
-
+```
 ## Learning Objectives
 
 - Understanding JDBC connectivity
