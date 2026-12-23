@@ -1,0 +1,16 @@
+# Compiled Java files
+*.class
+bin/
+
+# Eclipse temporary files
+.metadata/
+
+# Log files
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Secrets
+.env
