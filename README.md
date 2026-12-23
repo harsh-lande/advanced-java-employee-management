@@ -31,17 +31,29 @@ The project demonstrates how Java, JSP, Servlets, and JDBC work together to perf
 
 ## Project Structure
 
-```text
-EmployeeManagementSystem/
+advanced-java-employee-management/
+│
 ├── src/
-│   └── com.emp/
-│       ├── bean/
-│       ├── dao/
-│       └── db/
-├── WebContent/
-├── README.md
-└── .gitignore
-```
+│   └── main/
+│       ├── java/
+│       │   └── com/
+│       │       └── emp/
+│       │           ├── bean/
+│       │           ├── dao/
+│       │           └── servlet/
+│       │
+│       └── webapp/
+│           ├── META-INF/
+│           ├── WEB-INF/
+│           ├── emp.html
+│           ├── index.html
+│           └── viewEmp.jsp
+│
+├── .settings/
+├── .classpath
+├── .project
+├── .gitignore
+└── README.md
 
 ## Learning Objectives
 
