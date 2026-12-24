@@ -1,24 +1,169 @@
+```html
 <!DOCTYPE html>
 <html>
 <head>
 <meta charset="UTF-8">
-<title>Insert title here</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Add Employee</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: Arial, sans-serif;
+    background: radial-gradient(circle at top, #142b3d, #080d18 65%);
+    color: #ffffff;
+    padding: 20px;
+}
+
+.container {
+    width: 100%;
+    max-width: 480px;
+    padding: 35px;
+    background: rgba(17, 30, 47, 0.75);
+    border: 1px solid rgba(34, 211, 238, 0.3);
+    border-radius: 18px;
+    box-shadow: 0 15px 45px rgba(0, 0, 0, 0.4);
+}
+
+h2 {
+    text-align: center;
+    font-size: 27px;
+    margin-bottom: 8px;
+    color: #22d3ee;
+}
+
+.subtitle {
+    text-align: center;
+    color: #94a3b8;
+    font-size: 14px;
+    margin-bottom: 30px;
+}
+
+.form-group {
+    margin-bottom: 19px;
+}
+
+label {
+    display: block;
+    margin-bottom: 8px;
+    color: #dbeafe;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+input[type="text"] {
+    width: 100%;
+    padding: 13px 14px;
+    border: 1px solid #334155;
+    border-radius: 9px;
+    outline: none;
+    background: #0b1422;
+    color: #ffffff;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+input[type="text"]:focus {
+    border-color: #22d3ee;
+    box-shadow: 0 0 0 3px rgba(34, 211, 238, 0.12);
+}
+
+input::placeholder {
+    color: #64748b;
+}
+
+.submit-btn {
+    width: 100%;
+    padding: 14px;
+    margin-top: 10px;
+    border: none;
+    border-radius: 9px;
+    background: linear-gradient(135deg, #06b6d4, #0891b2);
+    color: #06121c;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.submit-btn:hover {
+    background: linear-gradient(135deg, #67e8f9, #22d3ee);
+    transform: translateY(-2px);
+}
+
+.footer {
+    text-align: center;
+    margin-top: 22px;
+    color: #64748b;
+    font-size: 12px;
+}
+
+@media (max-width: 500px) {
+    .container {
+        padding: 25px 20px;
+    }
+}
+</style>
 </head>
+
 <body>
-	<center>
-	
-	<fieldset style="width: 400px; border: 2px solid black;">
-		<h2>Employee Details</h2>
-		<form action="aes" method="post">
-			Employee Id: <input type="text" name="eid"><br><br>
-			Employee First Name: <input type="text" name="efname"><br><br>
-			Employee Last Name: <input type="text" name="elname"><br><br>
-			Employee Salary: <input type="text" name="esal"><br><br>
-			Employee Address: <input type="text" name="eaddr"><br><br>
-			
-			 <input type="submit" value="Insert Data"><br><br>
-		</form>
-	
-	</fieldset>
+
+<div class="container">
+
+    <h2>Employee Details</h2>
+    <p class="subtitle">Enter employee information below</p>
+
+    <form action="aes" method="post">
+
+        <div class="form-group">
+            <label>Employee ID</label>
+            <input type="text" name="eid"
+                   placeholder="Enter employee ID">
+        </div>
+
+        <div class="form-group">
+            <label>First Name</label>
+            <input type="text" name="efname"
+                   placeholder="Enter first name">
+        </div>
+
+        <div class="form-group">
+            <label>Last Name</label>
+            <input type="text" name="elname"
+                   placeholder="Enter last name">
+        </div>
+
+        <div class="form-group">
+            <label>Employee Salary</label>
+            <input type="text" name="esal"
+                   placeholder="Enter salary">
+        </div>
+
+        <div class="form-group">
+            <label>Employee Address</label>
+            <input type="text" name="eaddr"
+                   placeholder="Enter address">
+        </div>
+
+        <input type="submit" value="Insert Employee" class="submit-btn">
+
+    </form>
+
+    <div class="footer">
+        Employee Management System | Advanced Java Project
+    </div>
+
+</div>
+
 </body>
 </html>
+```

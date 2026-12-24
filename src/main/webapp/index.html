@@ -1,18 +1,171 @@
+```html
 <!DOCTYPE html>
 <html>
 <head>
-<meta charset="UTF-8">
-<title>Insert title here</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Employee Management System</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            min-height: 100vh;
+            background: #080d18;
+            color: white;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 30px;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 1000px;
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 45px;
+        }
+
+        .header h1 {
+            font-size: 36px;
+            color: #22d3ee;
+            margin-bottom: 12px;
+        }
+
+        .header p {
+            color: #94a3b8;
+            font-size: 15px;
+        }
+
+        .dashboard {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 25px;
+        }
+
+        .card {
+            background: rgba(20, 30, 48, 0.85);
+            border: 1px solid #26364d;
+            border-radius: 15px;
+            padding: 35px;
+            text-align: center;
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-6px);
+            border-color: #22d3ee;
+            box-shadow: 0 10px 30px rgba(34, 211, 238, 0.12);
+        }
+
+        .icon {
+            font-size: 38px;
+            margin-bottom: 18px;
+        }
+
+        .card h2 {
+            font-size: 21px;
+            margin-bottom: 12px;
+        }
+
+        .card p {
+            color: #94a3b8;
+            font-size: 14px;
+            line-height: 1.6;
+            margin-bottom: 25px;
+        }
+
+        .btn {
+            display: inline-block;
+            text-decoration: none;
+            background: #0891b2;
+            color: white;
+            padding: 12px 25px;
+            border-radius: 7px;
+            font-size: 14px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            background: #22d3ee;
+            color: #080d18;
+        }
+
+        .footer {
+            text-align: center;
+            color: #64748b;
+            margin-top: 40px;
+            font-size: 13px;
+        }
+
+        @media (max-width: 600px) {
+            .dashboard {
+                grid-template-columns: 1fr;
+            }
+
+            .header h1 {
+                font-size: 27px;
+            }
+        }
+    </style>
 </head>
+
 <body>
-		<center>
-		<fieldset style="width: 400px; border: 2px solid black;">
-			<h1>
-			
-			<a href="emp.html">Add Employee Data</a><br><br>
-			 <a href="view">View Employee Data</a>
-                <br><br>
-			</h1>
-		</fieldset>
+
+    <div class="container">
+
+        <div class="header">
+            <h1>Employee Management System</h1>
+            <p>Manage your employee records efficiently</p>
+        </div>
+
+        <div class="dashboard">
+
+            <div class="card">
+                <div class="icon">👤</div>
+                <h2>Add Employee</h2>
+                <p>Register a new employee and save their details in the database.</p>
+                <a href="emp.html" class="btn">Add Employee</a>
+            </div>
+
+            <div class="card">
+                <div class="icon">📋</div>
+                <h2>View Employees</h2>
+                <p>View all registered employees and access their records.</p>
+                <a href="view" class="btn">View Employees</a>
+            </div>
+
+            <div class="card">
+                <div class="icon">✏️</div>
+                <h2>Update Employee</h2>
+                <p>Modify existing employee information using their employee ID.</p>
+                <a href="view" class="btn">Update Employee</a>
+            </div>
+
+            <div class="card">
+                <div class="icon">🗑️</div>
+                <h2>Delete Employee</h2>
+                <p>Remove an employee record from the database when required.</p>
+                <a href="view" class="btn">Delete Employee</a>
+            </div>
+
+        </div>
+
+        <div class="footer">
+            <p>Employee Management System | Advanced Java Learning Project</p>
+        </div>
+
+    </div>
+
 </body>
 </html>
+```
